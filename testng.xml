@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EnterpriseHrmsCoreMasterRegressionSuite">
+    <test name="FlagshipCoreExecutionPipes">
+        <classes>
+            <class name="com.hrms.tests.functional.HrmsCoreWorkflowsTest"/>
+            <class name="com.hrms.tests.payroll.PayrollProcessingTest"/>
+            <class name="com.hrms.tests.security.RoleSecurityTest"/>
+        </classes>
+    </test>
+</suite>
